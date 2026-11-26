@@ -14,7 +14,7 @@
 
 - date: 2026-11-26
   text: >-
-    Happy to have been invited to give a talk at Tilburg University! Many thanks to Prof. Sicco Verwer for the
+    Happy to have been invited to give a [talk](/talks/) at Tilburg University! Many thanks to Prof. Sicco Verwer for the
     opportunity. I spoke about what security analysts need from AI beyond accuracy, from LLM assistants that help
     experts write and check detection rules to neuro-symbolic detectors that have expert knowledge built in.
 
@@ -22,8 +22,8 @@
   text: >-
     Our paper [Beyond the Syntax: Do Security Experts Trust LLMs for NIDS Rule Engineering?](https://doi.org/10.1145/3847352.3848108)
     was selected as one of 8 spotlight papers at [AISec 2026](https://aisec.cc/), co-located with ACM CCS 2026.
-    A reality check on LLM-written intrusion detection rules: they look right but are often too broad, so the experts in
-    our user study see LLMs as drafting and checking aids rather than autonomous rule writers.
+    It is a reality check on LLM-written intrusion detection rules. They look right but are often too broad, so the
+    experts in our user study see LLMs as drafting and checking aids rather than autonomous rule writers.
   gallery:
     title: Bits from AISec 2026
     folder: /images/events/aisec_2026/
