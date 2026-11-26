@@ -4,10 +4,21 @@
 # replaces the shown date), type (label), title, context, place, link,
 # slides (PDF in files/slides/) and thumb (first slide, images/talk_thumbnails/).
 # No slides: the box says "(slides to be added soon)".
+# Slide PDFs show every animation step: one page per click, each keeping the
+# slide's own number, hidden slides left out (Andrea, 2026-11-26, for all past
+# and future talks). PowerPoint's PDF export flattens animations, so expand the
+# clicks on a scratch copy of the deck first; Keynote: "each stage of builds".
 # Slides mentioning papers under review: ask Andrea. On 2026-11-15 Andrea chose
 # to publish the TU Eindhoven and VU decks in full (no anonymity concern).
 # Not here: Dagstuhl Seminar 26421 (Oct 2026), an invitation, not a talk (Andrea,
 # 2026-11-13). It is a news item on the home page.
+
+- date: 2026-11-26
+  type: Invited talk
+  title: "Beyond Accuracy: What SOC Analysts Need from AI"
+  place: Tilburg University, Tilburg (NL)
+  slides: /files/slides/tilburg2026.pdf
+  thumb: /images/talk_thumbnails/tilburg2026.jpg
 
 - date: 2026-09-24
   type: Talk

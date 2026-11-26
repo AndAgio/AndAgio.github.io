@@ -12,6 +12,12 @@
 #   shown only once every listed photo is there. `size: large` shows bigger photos
 #   (good for a single group photo). Clicking a photo opens it full size.
 
+- date: 2026-11-26
+  text: >-
+    Happy to have been invited to give a talk at Tilburg University! Many thanks to Prof. Sicco Verwer for the
+    opportunity. I spoke about what security analysts need from AI beyond accuracy, from LLM assistants that help
+    experts write and check detection rules to neuro-symbolic detectors that have expert knowledge built in.
+
 - date: 2026-11-15
   text: >-
     Our paper [Beyond the Syntax: Do Security Experts Trust LLMs for NIDS Rule Engineering?](https://doi.org/10.1145/3847352.3848108)
